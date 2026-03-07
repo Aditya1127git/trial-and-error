@@ -1,0 +1,1 @@
+alert("to ye esa ki koi Admin ke alwa access mt krna ");
